@@ -1,0 +1,69 @@
+# ==========================================
+# Casa Inteligente - .gitignore
+# ==========================================
+
+# --- Credenciales y configuración local ---
+.env
+.env.*
+!.env.example
+secrets.h
+config.local.h
+*serviceAccount*.json
+*firebase-adminsdk*.json
+*.pem
+*.key
+
+# --- ESP32 / Arduino IDE / PlatformIO ---
+build/
+.pio/
+.arduino-cli/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.d
+*.eep
+*.lss
+*.sym
+sketch_*.ino.bak
+
+# --- Firebase CLI / Hosting ---
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+ui-debug.log
+pglite-debug.log
+
+# --- Node / herramientas web locales ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Editores e IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*.orig
+*.bak
+*.tmp
+*~
+
+# --- Sistema operativo ---
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+.directory
